@@ -1,0 +1,12 @@
+This distribution includes Python and third-party libraries.
+Python license: runtime/LICENSE.txt
+Package license texts and metadata: runtime/Lib/site-packages/*.dist-info/
+Playwright: runtime/Lib/site-packages/playwright/driver/package/LICENSE
+Vendored public request signer: engine/vendor/UPSTREAM_LICENSE
+Upstream signer attribution: Evil0ctal/Douyin_TikTok_Download_API, src/dtk/signing/native.
+
+Major components: Python 3.12.14, Playwright 1.63.0, curl_cffi 0.16.3,
+f2 0.0.1.7, openpyxl 3.1.5 and their transitive dependencies.
+The source for this application is included in desktop.py and engine/.
+This application is not affiliated with or endorsed by Douyin, ByteDance,
+Microsoft, the Python Software Foundation or these library maintainers.
